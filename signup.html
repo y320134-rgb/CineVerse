@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse | Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a class="logo" href="index.html">CineVerse</a>
+
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="movies.html">Movies</a>
+        <a href="upcoming.html">Upcoming</a>
+        <a href="about.html">About Us</a>
+        <a data-user-link href="login.html">Login</a>
+        <button id="themeToggle" class="theme-btn">☀️ Light</button>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <h1>Create Your Account</h1>
+        <p>Join CineVerse and start your movie journey.</p>
+    </section>
+
+    <section class="panel form-panel">
+
+        <h2 class="section-title">Sign Up</h2>
+
+        <form id="signupForm">
+
+            <div class="form-group">
+                <label for="userName">Username</label>
+                <input
+                    type="text"
+                    id="userName"
+                    placeholder="Choose a username"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="userPassword">Password</label>
+                <input
+                    type="password"
+                    id="userPassword"
+                    placeholder="Create a password"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="btn">
+                Create Account
+            </button>
+
+            <p id="loginMessage" class="muted"></p>
+
+        </form>
+
+        <p class="muted">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </p>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    © 2026 CineVerse. All Rights Reserved.
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

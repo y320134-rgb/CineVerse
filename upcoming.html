@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CineVerse | Coming Soon</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+.coming-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin: 30px 0;
+}
+
+.coming-card {
+    background: #1b1b2b;
+    border: 1px solid #34344c;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.coming-card:hover {
+    transform: translateY(-7px);
+    border-color: #a78bfa;
+}
+
+.poster {
+    height: 230px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+.poster span {
+    text-shadow: 0 3px 10px #000;
+}
+
+.card-info {
+    padding: 18px;
+}
+
+.card-info h3 {
+    margin-top: 0;
+    color: #c4b5fd;
+}
+
+.release {
+    color: #a78bfa;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.tag {
+    display: inline-block;
+    background: #30284c;
+    color: #ddd6fe;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.coming-note {
+    text-align: center;
+    color: #aaa;
+    margin: 20px 0;
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="logo" href="index.html">CineVerse</a>
+
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="movies.html">Movies</a>
+        <a href="upcoming.html">Upcoming</a>
+        <a href="about.html">About Us</a>
+        <a data-user-link href="login.html">Login</a>
+        <button id="themeToggle" class="theme-btn">☀️ Light</button>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <h1>Coming Soon 🎬</h1>
+        <p>Get ready for the next big movie experiences!</p>
+    </section>
+
+    <h2 class="section-title">Upcoming Movies 2026 - 2027</h2>
+
+    <div class="coming-grid">
+
+        <div class="coming-card">
+            <div class="poster" style="background:linear-gradient(135deg,#172554,#6d28d9)">
+                <span>AVENGERS<br>DOOMSDAY</span>
+            </div>
+            <div class="card-info">
+                <span class="tag">Action / Sci-Fi</span>
+                <h3>Avengers: Doomsday</h3>
+                <p class="muted">The Avengers face a new powerful threat.</p>
+                <p class="release">December 18, 2026</p>
+            </div>
+        </div>
+
+        <div class="coming-card">
+            <div class="poster" style="background:linear-gradient(135deg,#713f12,#b45309)">
+                <span>DUNE<br>PART THREE</span>
+            </div>
+            <div class="card-info">
+                <span class="tag">Sci-Fi / Adventure</span>
+                <h3>Dune: Part Three</h3>
+                <p class="muted">Return to the mysterious world of Arrakis.</p>
+                <p class="release">December 18, 2026</p>
+            </div>
+        </div>
+
+        <div class="coming-card">
+            <div class="poster" style="background:linear-gradient(135deg,#064e3b,#0f766e)">
+                <span>JUMANJI<br>OPEN WORLD</span>
+            </div>
+            <div class="card-info">
+                <span class="tag">Adventure / Comedy</span>
+                <h3>Jumanji: Open World</h3>
+                <p class="muted">A new adventure begins inside the game.</p>
+                <p class="release">December 25, 2026</p>
+            </div>
+        </div>
+
+        <div class="coming-card">
+            <div class="poster" style="background:linear-gradient(135deg,#164e63,#0284c7)">
+                <span>ICE AGE<br>BOILING POINT</span>
+            </div>
+            <div class="card-info">
+                <span class="tag">Animation / Comedy</span>
+                <h3>Ice Age: Boiling Point</h3>
+                <p class="muted">A new animated adventure with familiar friends.</p>
+                <p class="release">February 5, 2027</p>
+            </div>
+        </div>
+
+        <div class="coming-card">
+            <div class="poster" style="background:linear-gradient(135deg,#7f1d1d,#be123c)">
+                <span>SONIC<br>THE HEDGEHOG 4</span>
+            </div>
+            <div class="card-info">
+                <span class="tag">Action / Family</span>
+                <h3>Sonic the Hedgehog 4</h3>
+                <p class="muted">Sonic returns for another exciting journey.</p>
+                <p class="release">March 19, 2027</p>
+            </div>
+        </div>
+
+        <div class="coming-card">
+            <div class="poster" style="background:linear-gradient(135deg,#14532d,#15803d)">
+                <span>THE LEGEND<br>OF ZELDA</span>
+            </div>
+            <div class="card-info">
+                <span class="tag">Fantasy / Adventure</span>
+                <h3>The Legend of Zelda</h3>
+                <p class="muted">A fantasy adventure inspired by the famous game.</p>
+                <p class="release">May 7, 2027</p>
+            </div>
+        </div>
+
+        <div class="coming-card">
+            <div class="poster" style="background:linear-gradient(135deg,#7e22ce,#be185d)">
+                <span>SPIDER-MAN<br>BEYOND THE SPIDER-VERSE</span>
+            </div>
+            <div class="card-info">
+                <span class="tag">Animation / Action</span>
+                <h3>Spider-Man: Beyond the Spider-Verse</h3>
+                <p class="muted">Miles Morales continues his multiverse journey.</p>
+                <p class="release">June 18, 2027</p>
+            </div>
+        </div>
+
+        <div class="coming-card">
+            <div class="poster" style="background:linear-gradient(135deg,#365314,#65a30d)">
+                <span>SHREK 5</span>
+            </div>
+            <div class="card-info">
+                <span class="tag">Animation / Comedy</span>
+                <h3>Shrek 5</h3>
+                <p class="muted">The beloved animated characters return.</p>
+                <p class="release">June 2027</p>
+            </div>
+        </div>
+
+    </div>
+
+    <p class="coming-note">
+        Release dates are planned dates and may change.
+        Dates shown are not necessarily the Egyptian cinema release dates.
+    </p>
+
+</main>
+
+<footer class="footer">
+    © 2026 CineVerse. All Rights Reserved.
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

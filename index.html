@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse | Home</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .featured-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+            margin: 25px 0 40px;
+        }
+
+        .featured-card {
+            background: #1b1b2b;
+            border: 1px solid #34344c;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .featured-card:hover {
+            transform: translateY(-7px);
+            border-color: #a78bfa;
+        }
+
+        .featured-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .featured-info {
+            padding: 18px;
+        }
+
+        .featured-info h3 {
+            color: #c4b5fd;
+            margin-top: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="logo" href="index.html">CineVerse</a>
+
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="movies.html">Movies</a>
+        <a href="upcoming.html">Upcoming</a>
+        <a href="about.html">About Us</a>
+        <a data-user-link href="login.html">Login</a>
+        <button id="themeToggle" class="theme-btn">☀️ Light</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to CineVerse</h1>
+
+    <p>
+        Discover movies, explore unforgettable stories,
+        and build your own movie collection.
+    </p>
+
+    <a class="btn" href="movies.html">Explore Movies</a>
+    <a class="btn secondary" href="about.html">About Us</a>
+</section>
+
+<main class="container">
+
+    <section class="panel creator">
+        <img src="myphoto(2).jpg"
+             alt="My Photo"
+             onerror="this.src='myphoto.jpg'; this.onerror=null;">
+
+        <h2 class="section-title">Yomna Hassan Elnasharty</h2>
+
+        <p class="muted">
+            A student interested in information technology
+            and web development.
+        </p>
+    </section>
+
+    <h2 class="section-title">⭐ Featured Movies</h2>
+
+    <div class="featured-grid">
+
+        <div class="featured-card">
+            <img
+                src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+                alt="Interstellar Poster">
+
+            <div class="featured-info">
+                <h3>Interstellar</h3>
+                <p class="muted">
+                    A journey beyond the stars to save humanity.
+                </p>
+                <a class="btn" href="movies.html">Explore</a>
+            </div>
+        </div>
+
+        <div class="featured-card">
+            <img
+                src="https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg"
+                alt="Inception Poster">
+
+            <div class="featured-info">
+                <h3>Inception</h3>
+                <p class="muted">
+                    Enter a world where dreams become reality.
+                </p>
+                <a class="btn" href="movies.html">Explore</a>
+            </div>
+        </div>
+
+        <div class="featured-card">
+            <img
+                src="https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqosgbbJyK.jpg"
+                alt="Avatar Poster">
+
+            <div class="featured-info">
+                <h3>Avatar</h3>
+                <p class="muted">
+                    Discover the magical world of Pandora.
+                </p>
+                <a class="btn" href="movies.html">Explore</a>
+            </div>
+        </div>
+
+    </div>
+
+    <h2 class="section-title">Explore CineVerse</h2>
+
+    <div class="grid">
+
+        <div class="panel">
+            <h3>🎬 Movie Library</h3>
+            <p class="muted">
+                Search movies and filter by genre.
+            </p>
+            <a class="btn" href="movies.html">Browse Movies</a>
+        </div>
+
+        <div class="panel">
+            <h3>👤 Your Profile</h3>
+            <p class="muted">
+                Keep your favorites and recently viewed movies.
+            </p>
+            <a class="btn" href="profile.html">My Profile</a>
+        </div>
+
+        <div class="panel">
+            <h3>🍿 Coming Soon</h3>
+            <p class="muted">
+                Discover upcoming movie releases.
+            </p>
+            <a class="btn" href="upcoming.html">See Upcoming</a>
+        </div>
+
+    </div>
+
+</main>
+
+<footer class="footer">
+    © 2026 CineVerse. All Rights Reserved.
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
